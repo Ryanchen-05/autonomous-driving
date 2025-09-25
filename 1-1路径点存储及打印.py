@@ -1,6 +1,6 @@
 import json
 #引入库
-path_point=[(x,2*x) for x in range(0,10)]
+path_point=[(x,2*x) for x in range(0,11)]
 #生成y=2x的路径
 with open("autopilot_path_points.json","w",encoding="utf-8") as f:
     json.dump(path_point,f,ensure_ascii=False,indent=4)
